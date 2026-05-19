@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parking Booking</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Parking Booking Service</p>
+          <h1>Reserve spots, track availability, and manage traffic flow.</h1>
+          <p class="subtitle">Simple web UI served from the backend.</p>
+        </div>
+        <div class="hero-card">
+          <p class="hero-title">Live updates</p>
+          <p class="hero-text">WebSocket pushes changes to the dashboard.</p>
+          <div class="hero-pill">/ws/updates</div>
+        </div>
+      </header>
+
+      <section class="panel" id="app"></section>
+    </main>
+    <script defer src="/app.js"></script>
+  </body>
+</html>
